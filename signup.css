@@ -1,0 +1,127 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  background-color: black;
+  color: white;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+body {
+  margin: 10px;
+}
+.logo {
+  height: 45px;
+  margin: 20px;
+  margin-top: 10px;
+  margin-bottom: 50px;
+  background-color: black;
+}
+.container {
+  max-width: 450px;
+  margin: 0 auto;
+  margin-bottom: 5px;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #737a855a;
+
+  /* display: flex;
+  flex-direction: column; */
+}
+
+.subtitle {
+  color: #737a85;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+h1 {
+  font-weight: 500;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 15px;
+  font-weight: 500;
+}
+input {
+  width: 100%;
+  padding: 18px;
+  border-radius: 12px;
+  border: 1px solid #737a85;
+  color: #737a85;
+  font-size: 16px;
+  margin-bottom: 30px;
+  font-weight: 500;
+}
+input::placeholder {
+  color: #737a85;
+}
+.con {
+  background-color: #314b84;
+  width: 100%;
+  padding: 18px;
+  border-radius: 40px;
+  border: none;
+  font-size: 15px;
+  font-weight: 500;
+  color: black;
+  margin-bottom: 20px;
+}
+.btn {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 30px;
+}
+.btn i {
+  background-color: #3a3d45;
+  font-size: 20px;
+  position: absolute;
+  left: 30px;
+}
+.with {
+  padding: 18px;
+  margin-bottom: 10px;
+  border: none;
+  font-weight: 700;
+  font-size: 15px;
+  border-radius: 40px;
+  background-color: #3a3d45;
+  position: relative;
+}
+.sign {
+  font-weight: 600;
+  margin-bottom: 30px;
+  text-align: center;
+}
+.sign a {
+  text-decoration: none;
+  color: #578bfa;
+}
+
+.policy {
+  font-size: 14px;
+  color: #737a85;
+}
+.policy a {
+  color: #737a85;
+  text-decoration: underline;
+}
+.cert {
+  color: #737a85;
+}
+.or {
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  color: #3a3d45;
+  gap: 16px;
+}
+hr {
+  width: 200px;
+  color: #3a3d45;
+  background-color: #3a3d45;
+}
